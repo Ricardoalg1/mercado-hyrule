@@ -1,0 +1,30 @@
+[
+  [
+    [
+      "MERGE",
+      "MERGE"
+    ],
+    "1"
+  ],
+  [
+    [
+      "MERGE",
+      "DELETE"
+    ],
+    "0"
+  ],
+  [
+    [
+      "DELETE",
+      "DELETE"
+    ],
+    "0"
+  ],
+  [
+    [
+      "DELETE",
+      "MERGE"
+    ],
+    "1"
+  ]
+]

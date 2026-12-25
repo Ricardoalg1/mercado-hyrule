@@ -1,0 +1,20 @@
+[
+  [
+    [
+      "5"
+    ],
+    "GET /productos/5"
+  ],
+  [
+    [
+      "1"
+    ],
+    "GET /productos/1"
+  ],
+  [
+    [
+      "9"
+    ],
+    "GET /productos/9"
+  ]
+]

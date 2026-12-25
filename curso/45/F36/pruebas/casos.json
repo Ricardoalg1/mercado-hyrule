@@ -1,0 +1,26 @@
+[
+  [
+    [
+      "arco",
+      "Link",
+      "80"
+    ],
+    "Recibo[item=arco, total=80]"
+  ],
+  [
+    [
+      "uva",
+      "Sidon",
+      "4"
+    ],
+    "Recibo[item=uva, total=4]"
+  ],
+  [
+    [
+      "pan",
+      "Zelda",
+      "7"
+    ],
+    "Recibo[item=pan, total=7]"
+  ]
+]

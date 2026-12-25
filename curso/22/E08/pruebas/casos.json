@@ -1,0 +1,34 @@
+[
+  [
+    [
+      "publico",
+      "arco.svg",
+      "2"
+    ],
+    "/assets/arco.svg?v=2"
+  ],
+  [
+    [
+      "privado",
+      "r",
+      "3"
+    ],
+    "no-store"
+  ],
+  [
+    [
+      "publico",
+      "sal.png",
+      "5"
+    ],
+    "/assets/sal.png?v=5"
+  ],
+  [
+    [
+      "privado",
+      "ficha",
+      "4"
+    ],
+    "no-store"
+  ]
+]

@@ -1,0 +1,26 @@
+[
+  [
+    [
+      "BOOT-INF/lib/a.jar",
+      "app.jar"
+    ],
+    "1"
+  ],
+  [
+    [],
+    "0"
+  ],
+  [
+    [
+      "BOOT-INF/lib/a.jar",
+      "BOOT-INF/lib/b.jar"
+    ],
+    "2"
+  ],
+  [
+    [
+      "BOOT-INF/lib/a.txt"
+    ],
+    "0"
+  ]
+]

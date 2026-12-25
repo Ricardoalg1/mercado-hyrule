@@ -1,0 +1,20 @@
+[
+  [
+    [
+      "comprar"
+    ],
+    "true"
+  ],
+  [
+    [
+      "leer"
+    ],
+    "false"
+  ],
+  [
+    [
+      "consultar"
+    ],
+    "false"
+  ]
+]

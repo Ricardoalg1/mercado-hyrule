@@ -1,0 +1,26 @@
+[
+  [
+    [
+      "java.lang.Long",
+      "foo.Bar"
+    ],
+    "foo.Bar"
+  ],
+  [
+    [
+      "java.lang.Object"
+    ],
+    "listo"
+  ],
+  [
+    [
+      "uno.A",
+      "dos.B"
+    ],
+    "uno.A"
+  ],
+  [
+    [],
+    "listo"
+  ]
+]

@@ -1,0 +1,23 @@
+[
+  [
+    [
+      "/productos",
+      "abc"
+    ],
+    "Bearer abc sin-pase"
+  ],
+  [
+    [
+      "/pases",
+      "abc"
+    ],
+    "sin-pase sin-pase"
+  ],
+  [
+    [
+      "/otra",
+      "xy"
+    ],
+    "sin-pase sin-pase"
+  ]
+]

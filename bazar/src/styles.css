@@ -1,0 +1,5 @@
+body{background:#102c27;color:#fff5dc;font:17px system-ui}main{max-width:800px;margin:7vh auto;padding:20px}h1{font:clamp(32px,5vw,58px) Georgia}small,p{color:#ffda89}form,article{display:flex;gap:12px;flex-wrap:wrap;padding:18px;border-radius:16px;align-items:center;margin:18px 0;background:#20443a}input,button{font:inherit;padding:10px;border:1px solid #bba478;border-radius:9px;background:#ffefc4;color:#193e30;max-width:100%;box-sizing:border-box}input{width:100%;display:block;margin-top:6px;background:#fffaf0}label{flex:1 1 120px}button{cursor:pointer;font-weight:bold}strong{flex:1 1 180px}button:disabled{opacity:.55}
+
+.ruta{padding:20px;border:1px solid #d6b77c;border-radius:16px;background:#153630}
+.ruta h2{margin:8px 0 12px;font:30px Georgia}.ruta small{display:block;overflow-wrap:anywhere}
+.ruta select,.ruta button{padding:9px 12px;font:inherit;border:0;border-radius:8px;margin:6px}

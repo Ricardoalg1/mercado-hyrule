@@ -1,0 +1,30 @@
+[
+  [
+    [
+      "health",
+      "USER"
+    ],
+    "true"
+  ],
+  [
+    [
+      "metrics",
+      "USER"
+    ],
+    "false"
+  ],
+  [
+    [
+      "metrics",
+      "ADMIN"
+    ],
+    "true"
+  ],
+  [
+    [
+      "env",
+      "ADMIN"
+    ],
+    "false"
+  ]
+]

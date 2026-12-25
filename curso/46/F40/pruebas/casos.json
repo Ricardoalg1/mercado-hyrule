@@ -1,0 +1,23 @@
+[
+  [
+    [
+      "Link",
+      "Link"
+    ],
+    "true"
+  ],
+  [
+    [
+      "Link",
+      "Zelda"
+    ],
+    "false"
+  ],
+  [
+    [
+      "Link",
+      "link"
+    ],
+    "false"
+  ]
+]

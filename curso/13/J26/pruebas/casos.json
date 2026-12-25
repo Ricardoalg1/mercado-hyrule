@@ -1,0 +1,30 @@
+[
+  [
+    [
+      "0",
+      "dev.hyrule"
+    ],
+    "DEBUG"
+  ],
+  [
+    [
+      "300",
+      "dev.hyrule"
+    ],
+    "INFO"
+  ],
+  [
+    [
+      "299",
+      "dev.hyrule.api"
+    ],
+    "DEBUG"
+  ],
+  [
+    [
+      "8",
+      "org.datos"
+    ],
+    "INFO"
+  ]
+]

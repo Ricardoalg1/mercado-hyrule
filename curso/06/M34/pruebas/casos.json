@@ -1,0 +1,21 @@
+[
+  [
+    [
+      "mercado"
+    ],
+    "true"
+  ],
+  [
+    [
+      "otra"
+    ],
+    "false"
+  ],
+  [
+    [
+      "torre",
+      "mercado"
+    ],
+    "true"
+  ]
+]

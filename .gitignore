@@ -1,0 +1,13 @@
+.env
+**/target/
+**/dist/
+**/node_modules/
+**/.angular/
+__pycache__/
+
+.DS_Store
+.taller/
+respaldos/
+progreso.json
+aprendiz-hyrule/
+*.class

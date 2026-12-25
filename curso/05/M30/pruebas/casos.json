@@ -1,0 +1,20 @@
+[
+  [
+    [
+      "health"
+    ],
+    "true"
+  ],
+  [
+    [
+      "metrics"
+    ],
+    "true"
+  ],
+  [
+    [
+      "env"
+    ],
+    "false"
+  ]
+]

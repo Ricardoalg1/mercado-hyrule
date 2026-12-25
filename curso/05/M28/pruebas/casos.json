@@ -1,0 +1,20 @@
+[
+  [
+    [
+      "Long"
+    ],
+    "true"
+  ],
+  [
+    [
+      "Integer"
+    ],
+    "false"
+  ],
+  [
+    [
+      "String"
+    ],
+    "false"
+  ]
+]

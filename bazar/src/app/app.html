@@ -1,0 +1,36 @@
+<main>
+<small>◆ &nbsp; COMERCIO DE HYRULE &nbsp; / &nbsp; 01</small>
+<h1>Bazar de Kakariko</h1>
+@if (!conectado()) {
+  <form (ngSubmit)="entrar()">
+    <label>Contraseña de laboratorio · traveler<input type="password" name="clave" [(ngModel)]="clave" required></label>
+    <button [disabled]="!clave">Entrar</button>
+  </form>
+} @else {
+  <form (ngSubmit)="crear()" #producto="ngForm">
+    <label>ID<input type="number" name="id" [(ngModel)]="nuevo.id" required min="1"></label>
+    <label>Artículo<input name="nombre" [(ngModel)]="nuevo.nombre" required maxlength="60"></label>
+    <label>Rupias<input type="number" name="precio" [(ngModel)]="nuevo.precio" required min="1"></label>
+    <label>Stock<input type="number" name="stock" [(ngModel)]="nuevo.stock" required min="0"></label>
+    <button [disabled]="producto.invalid">Registrar</button>
+  </form>
+  <section class="ruta">
+    <small>CARAVANA · RED DE PRÁCTICA</small>
+    <h2>Enviar desde Kakariko</h2>
+    <label>Destino <select [(ngModel)]="destino" (ngModelChange)="trayecto.set('')">
+      @for(d of ['Tarrey','Hatelia','Rancho','Akkala'];track d){<option>{{d}}</option>}
+    </select></label>
+    <button (click)="consultar()">Consultar ruta</button>
+    <p>{{trayecto()}}</p>
+    @if(pendiente()){<button (click)="enviar()" [disabled]="ocupado()">Reintentar pedido</button>}
+    @if(ultimo()){<small>Pedido {{ultimo()}}</small><button (click)="recibo()">Leer recibo</button>}
+    <p role="status">{{mensaje()}}</p>
+  </section>
+  @for (p of productos(); track p.id) {
+    <article><strong>{{p.nombre}}</strong><span>{{p.precio}} rupias · {{p.stock}} en almacén</span>
+      <button (click)="cotizar(p)" [disabled]="p.stock<2">Cotizar dos</button>
+      <button (click)="enviar(p)" [disabled]="p.stock<1 || !!pendiente()">Comprar una unidad</button></article>
+  }
+  <button (click)="cerrar()">Salir</button>
+}
+@if(!conectado()){<p role="status">{{mensaje()}}</p>}</main>

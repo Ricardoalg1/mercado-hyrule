@@ -1,0 +1,26 @@
+[
+  [
+    [
+      "/productos"
+    ],
+    "true"
+  ],
+  [
+    [
+      "/productos/73"
+    ],
+    "true"
+  ],
+  [
+    [
+      "/productosX"
+    ],
+    "false"
+  ],
+  [
+    [
+      "/pases"
+    ],
+    "false"
+  ]
+]

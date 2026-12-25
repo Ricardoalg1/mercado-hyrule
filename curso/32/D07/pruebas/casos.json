@@ -1,0 +1,31 @@
+[
+  [
+    [
+      "T",
+      "T"
+    ],
+    "grafo,cache"
+  ],
+  [
+    [
+      "T",
+      "A",
+      "T"
+    ],
+    "grafo,grafo,cache"
+  ],
+  [
+    [
+      "K"
+    ],
+    "grafo"
+  ],
+  [
+    [
+      "K",
+      "K",
+      "K"
+    ],
+    "grafo,cache,cache"
+  ]
+]

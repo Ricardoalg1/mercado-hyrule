@@ -1,0 +1,30 @@
+[
+  [
+    [
+      "ID",
+      "cliente"
+    ],
+    "sesión"
+  ],
+  [
+    [
+      "ID",
+      "api"
+    ],
+    "rechazo"
+  ],
+  [
+    [
+      "ACCESS",
+      "api"
+    ],
+    "consulta"
+  ],
+  [
+    [
+      "ACCESS",
+      "cliente"
+    ],
+    "rechazo"
+  ]
+]

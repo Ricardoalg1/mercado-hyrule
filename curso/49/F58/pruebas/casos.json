@@ -1,0 +1,26 @@
+[
+  [
+    [
+      "package"
+    ],
+    "false"
+  ],
+  [
+    [
+      "verify"
+    ],
+    "true"
+  ],
+  [
+    [
+      "deploy"
+    ],
+    "true"
+  ],
+  [
+    [
+      "otra"
+    ],
+    "false"
+  ]
+]

@@ -1,0 +1,25 @@
+[
+  [
+    [
+      "ADMIN"
+    ],
+    "false"
+  ],
+  [
+    [
+      "ROLE_ADMIN"
+    ],
+    "true"
+  ],
+  [
+    [
+      "ROLE_USER",
+      "ROLE_ADMIN"
+    ],
+    "true"
+  ],
+  [
+    [],
+    "false"
+  ]
+]

@@ -1,0 +1,10 @@
+**
+!pom.xml
+!src
+!src/**
+!bazar
+!bazar/src
+!bazar/src/**
+!bazar/public
+!bazar/public/**
+!bazar/*.json

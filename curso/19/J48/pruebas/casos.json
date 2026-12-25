@@ -1,0 +1,26 @@
+[
+  [
+    [
+      "app@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    "true"
+  ],
+  [
+    [
+      "app:1"
+    ],
+    "false"
+  ],
+  [
+    [
+      "app@sha256:abc"
+    ],
+    "false"
+  ],
+  [
+    [
+      "app@sha256:0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "true"
+  ]
+]

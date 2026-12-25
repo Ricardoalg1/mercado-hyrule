@@ -1,0 +1,30 @@
+[
+  [
+    [
+      "/health",
+      "false"
+    ],
+    "true"
+  ],
+  [
+    [
+      "/api/a",
+      "false"
+    ],
+    "false"
+  ],
+  [
+    [
+      "/api/a",
+      "true"
+    ],
+    "true"
+  ],
+  [
+    [
+      "/otra",
+      "true"
+    ],
+    "false"
+  ]
+]

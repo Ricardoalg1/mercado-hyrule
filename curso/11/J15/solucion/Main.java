@@ -1,0 +1,11 @@
+import java.util.*;
+import java.util.stream.*;
+import org.springframework.http.*;
+import reactor.core.publisher.*;
+
+public class Main {
+    public static void main(String[] a) throws Exception {
+        int x = Integer.parseInt(a[0]);
+        System.out.println((x >= 1 && x <= 1000000 ? HttpStatus.CREATED : HttpStatus.BAD_REQUEST).value());
+    }
+}

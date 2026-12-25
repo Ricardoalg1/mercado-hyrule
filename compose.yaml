@@ -1,0 +1,99 @@
+name: feria-hyrule
+services:
+  redis:
+    image: redis:7.4-alpine
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:?Ejecuta primero preparar.py}
+    command: ["sh","-c","exec redis-server --save '' --requirepass \"$$REDIS_PASSWORD\""]
+    networks: [cache]
+    healthcheck:
+      test: ["CMD-SHELL","REDISCLI_AUTH=$$REDIS_PASSWORD redis-cli ping | grep PONG"]
+      interval: 5s
+      retries: 20
+  mongo:
+    build: ./mongo
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: localadmin
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT:?Falta preparar.py}
+      RECIBOS_PASSWORD: ${MONGO_PASSWORD:?Falta preparar.py}
+    volumes:
+      - documentos:/data/db
+    networks: [documentos]
+    healthcheck:
+      test: ["CMD","mongosh","--quiet","--eval","db.adminCommand('ping').ok || quit(1)"]
+      interval: 10s
+      timeout: 8s
+      retries: 18
+  neo4j:
+    image: neo4j:5.26-community
+    environment:
+      NEO4J_AUTH: neo4j/${GRAFO_PASSWORD:?Falta preparar.py}
+      NEO4J_server_memory_heap_initial__size: 192m
+      NEO4J_server_memory_heap_max__size: 256m
+      NEO4J_server_memory_pagecache_size: 64m
+    volumes: [grafo:/data]
+    networks: [grafo]
+    healthcheck:
+      test: ["CMD-SHELL","wget -qO- http://localhost:7474/ >/dev/null"]
+      interval: 5s
+      retries: 30
+  recibos:
+    build:
+      context: ./recibos
+      dockerfile: ../Dockerfile.servicio
+    environment:
+      SPRING_DATA_MONGODB_URI: mongodb://cajero:${MONGO_PASSWORD}@mongo:27017/feria?authSource=feria&serverSelectionTimeoutMS=2000
+    healthcheck:
+      test: ["CMD-SHELL","curl -fsS http://localhost:8080/listo > /dev/null"]
+      interval: 5s
+      retries: 24
+    networks: [recibos, documentos]
+    depends_on:
+      mongo: {condition: service_healthy}
+  rutas:
+    build:
+      context: ./rutas
+      dockerfile: ../Dockerfile.servicio
+    environment:
+      SPRING_NEO4J_URI: bolt://neo4j:7687
+      SPRING_NEO4J_AUTHENTICATION_USERNAME: neo4j
+      SPRING_NEO4J_AUTHENTICATION_PASSWORD: ${GRAFO_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL","curl -fsS http://localhost:8080/rutas/Tarrey >/dev/null"]
+      interval: 5s
+      retries: 24
+    networks: [rutas, grafo]
+    depends_on:
+      neo4j: {condition: service_healthy}
+  mercado:
+    build: .
+    environment:
+      LAB_PASSWORD: ${LAB_PASSWORD:?Falta preparar.py}
+      SERVER_ADDRESS: 0.0.0.0
+      SPRING_PROFILES_ACTIVE: caravana
+      SPRING_DATA_REDIS_HOST: redis
+      SPRING_DATA_REDIS_PASSWORD: ${REDIS_PASSWORD}
+      SPRING_DATASOURCE_URL: jdbc:h2:file:/datos/mercado
+      SPRING_JPA_HIBERNATE_DDL_AUTO: update
+    ports: ["127.0.0.1:${PUERTO:-8080}:8080"]
+    networks: [entrada, cache, recibos, rutas]
+    depends_on:
+      redis: {condition: service_healthy}
+      recibos: {condition: service_healthy}
+      rutas: {condition: service_healthy}
+    volumes: [mercado:/datos]
+    healthcheck:
+      test: ["CMD-SHELL","curl -fsS http://127.0.0.1:8080/actuator/health >/dev/null"]
+      interval: 5s
+      retries: 36
+networks:
+  entrada: {}
+  cache: {internal: true}
+  documentos: {internal: true}
+  recibos: {internal: true}
+  grafo: {internal: true}
+  rutas: {internal: true}
+volumes:
+  documentos:
+  grafo:
+  mercado:

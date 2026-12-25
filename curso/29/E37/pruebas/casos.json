@@ -1,0 +1,37 @@
+[
+  [
+    [
+      "BEGIN",
+      "stock",
+      "recibo",
+      "COMMIT"
+    ],
+    "true"
+  ],
+  [
+    [
+      "BEGIN",
+      "stock",
+      "COMMIT"
+    ],
+    "false"
+  ],
+  [
+    [
+      "stock",
+      "BEGIN",
+      "recibo",
+      "COMMIT"
+    ],
+    "false"
+  ],
+  [
+    [
+      "BEGIN",
+      "recibo",
+      "stock",
+      "COMMIT"
+    ],
+    "true"
+  ]
+]

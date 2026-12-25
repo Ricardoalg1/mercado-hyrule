@@ -1,0 +1,20 @@
+[
+  [
+    [
+      "AFTER_COMMIT"
+    ],
+    "true"
+  ],
+  [
+    [
+      "BEFORE_COMMIT"
+    ],
+    "false"
+  ],
+  [
+    [
+      "AFTER_ROLLBACK"
+    ],
+    "false"
+  ]
+]

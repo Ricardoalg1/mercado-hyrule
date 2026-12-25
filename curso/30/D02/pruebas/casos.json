@@ -1,0 +1,26 @@
+[
+  [
+    [
+      "healthy",
+      "healthy"
+    ],
+    "true"
+  ],
+  [
+    [
+      "healthy",
+      "starting"
+    ],
+    "false"
+  ],
+  [
+    [
+      "unhealthy"
+    ],
+    "false"
+  ],
+  [
+    [],
+    "false"
+  ]
+]

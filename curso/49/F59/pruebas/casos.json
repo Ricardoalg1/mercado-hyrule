@@ -1,0 +1,23 @@
+[
+  [
+    [
+      "local",
+      "create-drop"
+    ],
+    "true"
+  ],
+  [
+    [
+      "prod",
+      "create-drop"
+    ],
+    "false"
+  ],
+  [
+    [
+      "prod",
+      "validate"
+    ],
+    "true"
+  ]
+]

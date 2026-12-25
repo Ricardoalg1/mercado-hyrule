@@ -1,0 +1,26 @@
+[
+  [
+    [
+      "dev.hyrule.App"
+    ],
+    "BOOT-INF/classes/dev/hyrule/App.class"
+  ],
+  [
+    [
+      "Main"
+    ],
+    "BOOT-INF/classes/Main.class"
+  ],
+  [
+    [
+      "a.b.C"
+    ],
+    "BOOT-INF/classes/a/b/C.class"
+  ],
+  [
+    [
+      "z.X"
+    ],
+    "BOOT-INF/classes/z/X.class"
+  ]
+]

@@ -1,0 +1,20 @@
+[
+  [
+    [
+      "pase"
+    ],
+    "no-store"
+  ],
+  [
+    [
+      "catalogo"
+    ],
+    "no-cache"
+  ],
+  [
+    [
+      "articulo"
+    ],
+    "no-cache"
+  ]
+]

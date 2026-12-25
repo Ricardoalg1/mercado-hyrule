@@ -1,0 +1,20 @@
+[
+  [
+    [
+      "NUEVO"
+    ],
+    "LISTO"
+  ],
+  [
+    [
+      "LISTO"
+    ],
+    "ENTREGADO"
+  ],
+  [
+    [
+      "ENTREGADO"
+    ],
+    "ENTREGADO"
+  ]
+]

@@ -1,0 +1,30 @@
+[
+  [
+    [
+      "dev.app",
+      "dev.app.api"
+    ],
+    "true"
+  ],
+  [
+    [
+      "dev.app",
+      "dev.apple"
+    ],
+    "false"
+  ],
+  [
+    [
+      "a",
+      "a"
+    ],
+    "true"
+  ],
+  [
+    [
+      "org",
+      "dev.app"
+    ],
+    "false"
+  ]
+]

@@ -1,0 +1,30 @@
+[
+  [
+    [
+      "404",
+      "ausente"
+    ],
+    "404/ausente"
+  ],
+  [
+    [
+      "409",
+      "duplicado"
+    ],
+    "409/duplicado"
+  ],
+  [
+    [
+      "400",
+      "cantidad"
+    ],
+    "400/cantidad"
+  ],
+  [
+    [
+      "422",
+      "invalido"
+    ],
+    "422/invalido"
+  ]
+]

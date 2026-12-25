@@ -1,0 +1,25 @@
+[
+  [
+    [
+      "SCOPE_bazar"
+    ],
+    "true"
+  ],
+  [
+    [
+      "bazar"
+    ],
+    "false"
+  ],
+  [
+    [
+      "otro",
+      "SCOPE_bazar"
+    ],
+    "true"
+  ],
+  [
+    [],
+    "false"
+  ]
+]

@@ -1,0 +1,20 @@
+[
+  [
+    [
+      "api"
+    ],
+    "STATELESS"
+  ],
+  [
+    [
+      "web"
+    ],
+    "IF_REQUIRED"
+  ],
+  [
+    [
+      "sesion"
+    ],
+    "IF_REQUIRED"
+  ]
+]

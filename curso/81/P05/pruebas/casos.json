@@ -1,0 +1,30 @@
+[
+  [
+    [
+      "/productos",
+      "GET"
+    ],
+    "200"
+  ],
+  [
+    [
+      "/productos",
+      "POST"
+    ],
+    "201"
+  ],
+  [
+    [
+      "/productos",
+      "DELETE"
+    ],
+    "ausente"
+  ],
+  [
+    [
+      "/otra",
+      "GET"
+    ],
+    "ausente"
+  ]
+]

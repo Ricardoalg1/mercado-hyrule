@@ -1,0 +1,24 @@
+[
+  [
+    [
+      "--catalogo.nombre=Tarrey"
+    ],
+    "Tarrey"
+  ],
+  [
+    [],
+    "Kakariko"
+  ],
+  [
+    [
+      "--debug=true"
+    ],
+    "Kakariko"
+  ],
+  [
+    [
+      "--catalogo.nombre=Orni"
+    ],
+    "Orni"
+  ]
+]
